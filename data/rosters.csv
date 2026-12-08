@@ -1,0 +1,63 @@
+team_id,name,tm_name,number,position,bats,throws,school,class_year,status
+MAR,Jace Hollis,Jace Hollis,12,CF,L,R,Hanover College,Jr,Active
+MAR,Drew Mabry,Drew Mabry,4,SS,R,R,Elon University,So,Active
+MAR,Cole Ashby,Cole Ashby,21,1B,R,R,Radford University,Sr,Active
+MAR,Nate Brennan,Nate Brennan,7,LF,L,L,Liberty University,Jr,Active
+MAR,Tyler Voss,Tyler Voss,15,3B,R,R,James Madison University,So,Active
+MAR,Sam Okafor,Sam Okafor,9,RF,R,R,Old Dominion University,Fr,Active
+MAR,Ben Rourke,Ben Rourke,22,C,L,R,VMI,Jr,Active
+MAR,Max Pell,Max Pell,2,2B,R,R,William & Mary,So,Active
+MAR,Gavin Shaw,Gavin Shaw,30,UT,R,R,Longwood University,Sr,Active
+MAR,Eli Carver,Eli Carver,18,P,R,R,UNC Greensboro,Jr,Active
+MAR,Owen Pratt,Owen Pratt,33,P,R,R,High Point University,So,Active
+MAR,Luke Danner,Luke Danner,41,P,L,L,Campbell University,Fr,Active
+OPPONE,Kirk Lansing,Kirk Lansing,11,P,R,R,,,Active
+OPPONE,Rob Tate,Rob Tate,27,P,L,L,,,Active
+OPPONE,ONE Abbot,ONE Abbot,1,C,R,R,,,Active
+OPPONE,ONE Birch,ONE Birch,3,1B,L,R,,,Active
+OPPONE,ONE Cline,ONE Cline,5,2B,R,R,,,Active
+OPPONE,ONE Dorsey,ONE Dorsey,6,SS,R,R,,,Active
+OPPONE,ONE Ennis,ONE Ennis,8,3B,L,R,,,Active
+OPPONE,ONE Fulton,ONE Fulton,10,LF,R,R,,,Active
+OPPONE,ONE Grady,ONE Grady,14,CF,R,R,,,Active
+OPPONE,ONE Hume,ONE Hume,16,RF,L,R,,,Active
+OPPTWO,Hal Ewing,Hal Ewing,11,P,R,L,,,Active
+OPPTWO,Vic Moreno,Vic Moreno,27,P,L,R,,,Active
+OPPTWO,TWO Abbot,TWO Abbot,1,C,R,R,,,Active
+OPPTWO,TWO Birch,TWO Birch,3,1B,L,R,,,Active
+OPPTWO,TWO Cline,TWO Cline,5,2B,R,R,,,Active
+OPPTWO,TWO Dorsey,TWO Dorsey,6,SS,R,R,,,Active
+OPPTWO,TWO Ennis,TWO Ennis,8,3B,L,R,,,Active
+OPPTWO,TWO Fulton,TWO Fulton,10,LF,R,R,,,Active
+OPPTWO,TWO Grady,TWO Grady,14,CF,R,R,,,Active
+OPPTWO,TWO Hume,TWO Hume,16,RF,L,R,,,Active
+OPPTHREE,THREE Starter,THREE Starter,11,P,R,R,,,Active
+OPPTHREE,THREE Closer,THREE Closer,27,P,L,R,,,Active
+OPPTHREE,THREE Abbot,THREE Abbot,1,C,R,R,,,Active
+OPPTHREE,THREE Birch,THREE Birch,3,1B,L,R,,,Active
+OPPTHREE,THREE Cline,THREE Cline,5,2B,R,R,,,Active
+OPPTHREE,THREE Dorsey,THREE Dorsey,6,SS,R,R,,,Active
+OPPTHREE,THREE Ennis,THREE Ennis,8,3B,L,R,,,Active
+OPPTHREE,THREE Fulton,THREE Fulton,10,LF,R,R,,,Active
+OPPTHREE,THREE Grady,THREE Grady,14,CF,R,R,,,Active
+OPPTHREE,THREE Hume,THREE Hume,16,RF,L,R,,,Active
+OPPFOUR,FOUR Starter,FOUR Starter,11,P,R,L,,,Active
+OPPFOUR,FOUR Closer,FOUR Closer,27,P,L,R,,,Active
+OPPFOUR,FOUR Abbot,FOUR Abbot,1,C,R,R,,,Active
+OPPFOUR,FOUR Birch,FOUR Birch,3,1B,L,R,,,Active
+OPPFOUR,FOUR Cline,FOUR Cline,5,2B,R,R,,,Active
+OPPFOUR,FOUR Dorsey,FOUR Dorsey,6,SS,R,R,,,Active
+OPPFOUR,FOUR Ennis,FOUR Ennis,8,3B,L,R,,,Active
+OPPFOUR,FOUR Fulton,FOUR Fulton,10,LF,R,R,,,Active
+OPPFOUR,FOUR Grady,FOUR Grady,14,CF,R,R,,,Active
+OPPFOUR,FOUR Hume,FOUR Hume,16,RF,L,R,,,Active
+OPPFIVE,FIVE Starter,FIVE Starter,11,P,R,R,,,Active
+OPPFIVE,FIVE Closer,FIVE Closer,27,P,L,L,,,Active
+OPPFIVE,FIVE Abbot,FIVE Abbot,1,C,R,R,,,Active
+OPPFIVE,FIVE Birch,FIVE Birch,3,1B,L,R,,,Active
+OPPFIVE,FIVE Cline,FIVE Cline,5,2B,R,R,,,Active
+OPPFIVE,FIVE Dorsey,FIVE Dorsey,6,SS,R,R,,,Active
+OPPFIVE,FIVE Ennis,FIVE Ennis,8,3B,L,R,,,Active
+OPPFIVE,FIVE Fulton,FIVE Fulton,10,LF,R,R,,,Active
+OPPFIVE,FIVE Grady,FIVE Grady,14,CF,R,R,,,Active
+OPPFIVE,FIVE Hume,FIVE Hume,16,RF,L,R,,,Active

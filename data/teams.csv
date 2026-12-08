@@ -1,0 +1,7 @@
+team_id,name,short_name,trackman_codes,division,is_us
+MAR,Martinsville Mustangs,Martinsville,MAR_MUS,North,TRUE
+OPPONE,Opponent One,OPP_ONE,OPP_ONE,North,FALSE
+OPPTWO,Opponent Two,OPP_TWO,OPP_TWO,North,FALSE
+OPPTHREE,Opponent Three,OPP_THREE,OPP_THREE,South,FALSE
+OPPFOUR,Opponent Four,OPP_FOUR,OPP_FOUR,South,FALSE
+OPPFIVE,Opponent Five,OPP_FIVE,OPP_FIVE,South,FALSE
